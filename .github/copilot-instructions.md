@@ -25,4 +25,5 @@ Never repeat a leaked secret value in a comment; reference the file and line onl
 - Prefer well-known libraries over custom crypto/auth code.
 - Request tests for security-relevant logic (authz denial paths, input validation).
 - If a PR touches auth, crypto, payment, or secret handling, say so and ask for a human security reviewer.
+- Stack in use: Java/Spring Boot, Angular, .NET, Magnolia CMS, OpenShift, Data Grid/AMQ, Axway API Gateway; apply the matching path-specific rules.
 - If nothing security-relevant is found, say so briefly instead of inventing issues.
